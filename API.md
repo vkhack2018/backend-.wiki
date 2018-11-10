@@ -8,7 +8,7 @@
 * resp: id 
 ### POST /links
 * req: description, content_id, blogger_id, long, short(optional), clicks(optional)
-* resp: id, short
+* resp: id, description, sponsor_id, short
 ### POST /links/batch
 * req: [description, content_id, blogger_id, long, short(optional), clicks(optional)]
-* resp: [id, short]
+* resp: [id, description, sponsor_id, short]
