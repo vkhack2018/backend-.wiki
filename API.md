@@ -4,7 +4,7 @@
 * req: name, channel_link
 * resp: id
 ### POST /content
-* req: type, url, blogger_id, views(optional), likes(optional), dislikes(optional), name(optional)
+* req: type, url, picurl(optional), blogger_id, views(optional), likes(optional), dislikes(optional), name(optional)
 * resp: id 
 ### POST /links
 * req: description, content_id, blogger_id, long, short(optional), clicks(optional)
