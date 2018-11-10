@@ -7,8 +7,8 @@
 * req: type, url, blogger_id, views, likes, dislikes
 * resp: id 
 ### POST /links
-* req: description, content_id, blogger_id, long, short(optional), clicks
+* req: description, content_id, blogger_id, long, short(optional), clicks(optional)
 * resp: id, short
 ### POST /links/batch
-* req: [description, content_id, blogger_id, long, short(optional), clicks]
+* req: [description, content_id, blogger_id, long, short(optional), clicks(optional)]
 * resp: [id, short]
