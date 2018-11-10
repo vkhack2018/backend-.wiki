@@ -1,14 +1,14 @@
 ## endpoint: 172.20.39.62:8080
 
-* POST /blogger 
- + req: name, channel_link
- + resp: id
-* POST /content
-1. req: type, url, blogger_id, views, likes, dislikes
-1. resp: id 
-* POST /links
-1. req: description, content_id, blogger_id, long, short(optional), clicks
-1. resp: id, short
-* POST /links/batch
-1. req: [description, content_id, blogger_id, long, short(optional), clicks]
-1. resp: [id, short]
+### POST /blogger 
+* req: name, channel_link
+* resp: id
+### POST /content
+* req: type, url, blogger_id, views, likes, dislikes
+* resp: id 
+### POST /links
+* req: description, content_id, blogger_id, long, short(optional), clicks
+* resp: id, short
+### POST /links/batch
+* req: [description, content_id, blogger_id, long, short(optional), clicks]
+* resp: [id, short]
