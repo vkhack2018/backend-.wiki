@@ -16,6 +16,10 @@
 * req: link_id, time
 * resp: id
 
+***
+
+***
+
 ### GET /blogger/${bloggerId}/content 
 * resp example: 
 ```
