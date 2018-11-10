@@ -81,4 +81,38 @@
 	}]
 }
 ```
-
+### GET /content/${contentId} 
+* resp example: 
+```
+{
+	"id": 179,
+	"type": "video",
+	"url": "https://www.youtube.com/watch?v=mx43f3TjLGk",
+	"views": 4986,
+	"likes": 215,
+	"dislikes": 18,
+	"clicks_sum": 1240,
+	"links_count": 4,
+	"links": [{
+		"id": 606,
+		"short": "https://goo.gl/AHfrZZ",
+		"long": "https://www.banggood.com/Realacc-UXII-5_8G-1_6dBi-RHCPLHCP-TXRX-FPV-Antenna-SMARP-SMA-Male-p-1221550.html?p=6Q0405436908201402OK",
+		"clicks": 460
+	}, {
+		"id": 607,
+		"short": "https://goo.gl/JbCg5t",
+		"long": "https://www.banggood.com/Realacc-RHCP-Super-mini-AXII-Stubby-5_8GHz-1_6dBi-Antenna-For-TX-RX-Fatshark-Goggles-p-1221877.html?p=6Q0405436908201402OK",
+		"clicks": 324
+	}, {
+		"id": 608,
+		"short": "https://goo.gl/8jx6Jo",
+		"long": "https://www.banggood.com/Realacc-UXII-Stubby-RHCP-U_FLIPEX-IPX-5_8GHz-1_6dBi-Super-Mini-Antenna-For-TX-RX-Fatshark-Goggles-R-p-1256043.html?p=6Q0405436908201402OK",
+		"clicks": 237
+	}, {
+		"id": 609,
+		"short": "https://goo.gl/zfZDeg",
+		"long": "https://www.banggood.com/Realacc-UXII-5_8G-1_6dBi-MMCX-StraightMMCX-90-Degree-RHCP-FPV-Antenna-p-1256003.html?p=6Q0405436908201402OK",
+		"clicks": 219
+	}]
+}
+```
