@@ -116,3 +116,27 @@
 	}]
 }
 ```
+### GET /sponsor/${sponsorId}/top 
+* resp example:
+```
+{
+	"id": 95,
+	"name": "ALIEXPRESS",
+	"domain": "aliexpress.com",
+	"bloggers": [{
+		"id": 9,
+		"name": "Anik FPV",
+		"channel_link": "https://www.youtube.com/channel/UC29J5CXmsnqX7JPAzlU9yCQ",
+		"channel_pic_url": "https://yt3.ggpht.com/a-/AN66SAy95LHre8r_QGuLXNzubPSsQKbOBgK25hkg=s800-mo-c-c0xffffffff-rj-k-no",
+		"subscribers": 11639,
+		"total_clicks": 128689
+	}, {
+		"id": 10,
+		"name": "RC School models",
+		"channel_link": "https://www.youtube.com/channel/UCrRvbjv5hR1YrRoqIRjH3QA",
+		"channel_pic_url": "https://yt3.ggpht.com/a-/AN66SAx8MnkRDKHYgQ6tFKirL5VfMN4K_rd62J9pBw=s800-mo-c-c0xffffffff-rj-k-no",
+		"subscribers": 39065,
+		"total_clicks": 33503
+	}]
+}
+```
