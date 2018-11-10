@@ -23,6 +23,7 @@ create table public.content (
 	id SERIAL primary key,
 	type VARCHAR(64) default null,
 	url text not null,
+        name text default null,
 	blogger_id INT not null,
 	views INT default 0,
 	likes INT default 0,
