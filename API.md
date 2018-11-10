@@ -15,3 +15,66 @@
 ### POST /click
 * req: link_id, time
 * resp: id
+
+### GET /blogger/${bloggerId}/content 
+* resp example: 
+```
+{
+	"id": 45,
+	"name": "RC School models",
+	"channel_link": "https://www.youtube.com/channel/UCrRvbjv5hR1YrRoqIRjH3QA",
+	"content": [{
+		"id": 484,
+		"type": "video",
+		"url": "https://www.youtube.com/watch?v=OJ__UCTw5fs",
+		"views": 12342,
+		"likes": 446,
+		"dislikes": 11,
+		"links": [{
+			"id": 2516,
+			"short": "https://goo.gl/RWyPpN",
+			"long": "https://www.banggood.com/ru/Caddx-Turtle-FOV-145-Degree-Super-WDR-Mini-FPV-Camera-1080P-60fps-DVR-HD-Recording-OSD-for-RC-Drone-p-1320281.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 1972
+		}, {
+			"id": 2517,
+			"short": "https://goo.gl/TLM55a",
+			"long": "https://www.banggood.com/RunCam-Split-Mini-FOV-130-Degree-1080P60fps-WDR-Low-Latency-FPV-Camera-for-RC-Drone-p-1248767.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 759
+		}, {
+			"id": 2518,
+			"short": "https://goo.gl/rLqxbR",
+			"long": "https://www.banggood.com/RunCam-Split-2-FOV-130-Degree-1080P60fps-HD-Recording-Plus-WDR-FPV-Camera-NTSCPAL-Switchable-p-1212031.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 429
+		}]
+	}, {
+		"id": 485,
+		"type": "video",
+		"url": "https://www.youtube.com/watch?v=x3Sk0TEoeGA",
+		"views": 4773,
+		"likes": 269,
+		"dislikes": 7,
+		"links": [{
+			"id": 2519,
+			"short": "https://goo.gl/xgDQP1",
+			"long": "https://www.banggood.com/FrSky-Taranis-X-LITE-2_4GHz-ACCST-16CH-RC-Transmitter-Red-Black-for-RC-Racing-Drone-p-1257443.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 79
+		}, {
+			"id": 2520,
+			"short": "https://goo.gl/eNw75P",
+			"long": "https://www.banggood.com/FrSky-ACCST-Taranis-Q-X7-Transmitter-2_4G-16CH-White-Black-International-Version-p-1196246.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 63
+		}, {
+			"id": 2521,
+			"short": "https://goo.gl/AdThdh",
+			"long": "https://www.banggood.com/Original-FrSky-2_4G-16CH-ACCST-Taranis-X9D-Plus-Transmitter-Carton-Package-p-1121799.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 48
+		}, {
+			"id": 2522,
+			"short": "https://goo.gl/rZGEBM",
+			"long": "https://www.banggood.com/FrSky-R-XSR-Ultra-SBUS-CPPM-D16-16CH-Mini-Redundancy-Receiver-1-5g-for-RC-Multirotor-FPV-Racing-Drone-p-1186057.html?utm_source=Youtube&utm_medium=cussku&utm_campaign=436908_1205053&utm_content=10344&p=6Q0405436908201402OK",
+			"clicks": 68
+		}]
+	}]
+}
+```
+
