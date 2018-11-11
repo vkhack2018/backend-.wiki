@@ -15,6 +15,9 @@
 ### POST /click
 * req: link_id, time
 * resp: id
+### POST /click/batch
+* req: [link_id, time]
+* resp: [id]
 
 ***
 
